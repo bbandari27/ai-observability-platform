@@ -1,0 +1,4 @@
+ERROR: Database connection timeout
+WARN: Retry attempt failed
+ERROR: Service unavailable
+INFO: Restarting service
